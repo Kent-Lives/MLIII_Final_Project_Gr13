@@ -222,3 +222,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Model weights from gradcam.py (~45 MB each)
+checkpoints/
